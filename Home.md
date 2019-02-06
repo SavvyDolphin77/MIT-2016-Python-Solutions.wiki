@@ -1,4 +1,4 @@
-Welcome to the MIT-2016-Python-Solutions Wiki!
+# Welcome to the MIT-2016-Python-Solutions Wiki!
 
 This will outlay the current status of the project along with information on what is contained in the project.
 
